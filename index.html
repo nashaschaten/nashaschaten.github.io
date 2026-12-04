@@ -1,50 +1,29 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Kana Trainer — By @ilparataraxia</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kana Trainer</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="container">
-<header>
-<h1>Kana Trainer</h1>
-<p class="subtitle">Pilih baris kana yang ingin dipelajari — klik <em>Kata Berikutnya</em> untuk mengambil kata dari Jisho API.</p>
-</header>
+<main>
+  <h1>Kana Trainer</h1>
+  <p class="sub">Centang kolom kana yang ingin dilatih. Arahkan kursor ke kana untuk melihat romaji.</p>
 
-
-<section id="filters">
-<!-- Filter grid akan di-inject oleh script.js -->
-</section>
-
-
-<section id="main">
-<div id="word-card" class="card">
-<div id="japanese" class="japanese">—</div>
-<div id="reading" class="reading">—</div>
-<div id="romaji" class="romaji">—</div>
-
-
-<div id="controls" class="controls">
-<button id="show-reading">Tampilkan Cara Baca</button>
-<button id="show-meaning">Tampilkan Arti</button>
-<button id="next-word" class="primary">Kata Berikutnya</button>
-</div>
-
-
-<div id="meaning" class="meaning" aria-live="polite">(Arti akan muncul di sini)</div>
-<div id="meta" class="meta">Sumber arti: Jisho.org (Inggris)</div>
-</div>
-</section>
-
-
-<footer>
-<div>By : @ilparataraxia</div>
-</footer>
-</div>
-
-
+  <section>
+    <h2>Hiragana
+      <span class="links">
+        <a href="#" id="check-all">centang semua</a> |
+        <a href="#" id="uncheck-all">hapus semua</a>
+      </span>
+    </h2>
+    <div class="table-wrap">
+      <table id="hiragana"></table>
+    </div>
+    <p id="count" class="count"></p>
+  </section>
+</main>
 <script src="script.js"></script>
 </body>
 </html>
